@@ -125,7 +125,7 @@
 }
 
 /* RESPONSIVE DESIGN */
-@media (max-width: 660px) 
+@media (max-width: 660px)
 {
     .tituloprincipal
     {
@@ -138,7 +138,7 @@
     }
 }
 
-@media screen and (max-width:490px) 
+@media (max-width: 490px) 
 {
     .tituloprincipal
     {
