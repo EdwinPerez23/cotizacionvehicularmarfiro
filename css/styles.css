@@ -162,7 +162,7 @@
     
 }   
 
-@media screen and (max-width:340px) 
+@media (max-width: 340px) 
 {
     .tituloprincipal
     {
